@@ -30,3 +30,6 @@ dist-ssr
 
 # Supabase CLI temp
 supabase/.temp/
+# Also allow named placeholder templates while keeping local files ignored
+!.env.*.example
+.envrc
